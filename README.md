@@ -27,6 +27,22 @@ for industrial LLM inference systems.
 
 ---
 
+## Bilingual Course Library / 双语课程库
+
+**English:** Start with the [twelve-course curriculum](courses/README.md) for
+full lessons covering Linux, Python, C++, Rust, CUDA, Rust GPU, PyTorch, Candle,
+SGLang, DeepSeek, and reproducible benchmarks. Each course provides paired
+English and Chinese explanations, inline experiments, ten exercises with answers,
+official references, and an explicit validation record. The index maps all
+existing daily records to their primary courses and suggests reading paths.
+
+**中文：** 从[十二门完整课程](courses/README.md)开始系统学习 Linux、Python、
+C++、Rust、CUDA、Rust GPU、PyTorch、Candle、SGLang、DeepSeek 与可复现基准。
+每门课程包含中英配对讲解、内嵌实验、十道附答案习题、官方参考资料和明确的
+验证记录。目录将所有已有每日记录映射到主讲课程，并提供阅读路径。
+
+---
+
 ## 🎯 Goal / 目标
 
 **English:** I use this repository to turn my interest in CUDA and AI
@@ -78,6 +94,7 @@ general-purpose learning tracks.
 ```text
 cuda-90days/
 ├── README.md
+├── courses/               # Twelve bilingual courses / 十二门双语课程
 ├── days/                  # Daily records for 90 days / 90 天每日实验记录
 ├── kernels/
 │   ├── cuda_cpp/          # CUDA C++ kernel experiments / CUDA C++ kernel 实验
