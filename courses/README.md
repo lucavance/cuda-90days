@@ -38,7 +38,7 @@
 | 03 | Day032 |
 | 04 | Day017, Day033, Day037, Day041, Day042, Day043, Day044, Day046 |
 | 05 | Day001, Day002, Day003, Day010, Day011, Day012, Day045, Day047 |
-| 06 | Day005, Day006, Day008, Day009, Day013, Day014 |
+| 06 | Day005, Day006, Day008, Day009, Day013, Day014, Day048 |
 | 07 | Day020, Day021 |
 | 08 | Day025, Day028 |
 | 09 | Planned Candle topics / 规划中的 Candle 主题 |
